@@ -1,3 +1,14 @@
+## 🔄 Versione 1.15.17 – 2026-12-01
+
+### 👤 Utente
+
+#### Correzioni
+* [FIX] Nei comandi di tipo query che richiedono un filtro configurato, il riquadro dei parametri viene ora mostrato correttamente anche se il comando non è una procedura: prima compariva solo per le procedure, lasciando l'utente senza modo di impostare il filtro.
+
+### 🛠️ Admin
+
+* Nessuna modifica rilevante.
+
 ## 🔄 Versione 1.15.16 – 2026-11-24
 
 ### 👤 Utente
